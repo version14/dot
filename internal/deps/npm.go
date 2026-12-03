@@ -72,7 +72,7 @@ var npm = map[string]string{
 	"react-helmet-async":             "^3.0.0",
 	"react-router":                   "^8.2.0",
 	"reflect-metadata":               "^0.2.2",
-	"storybook":                      "^10.5.0",
+	"storybook":                      "^11.0.1",
 	"supertest":                      "^7.2.2",
 	"swagger-jsdoc":                  "^6.3.0",
 	"swagger-ui-express":             "^5.0.1",
