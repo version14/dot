@@ -20,7 +20,7 @@ var npm = map[string]string{
 	"@sentry/react":                  "^10.65.0",
 	"@storybook/nextjs":              "^10.5.0",
 	"@storybook/react":               "^10.5.0",
-	"@storybook/react-vite":          "^10.5.0",
+	"@storybook/react-vite":          "^11.0.1",
 	"@tailwindcss/postcss":           "^4.3.2",
 	"@tailwindcss/vite":              "^4.3.2",
 	"@tanstack/react-query":          "^5.101.2",
