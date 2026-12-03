@@ -18,7 +18,7 @@ var npm = map[string]string{
 	"@playwright/test":               "^1.61.1",
 	"@sentry/nextjs":                 "^10.65.0",
 	"@sentry/react":                  "^10.65.0",
-	"@storybook/nextjs":              "^10.5.0",
+	"@storybook/nextjs":              "^11.0.1",
 	"@storybook/react":               "^10.5.0",
 	"@storybook/react-vite":          "^10.5.0",
 	"@tailwindcss/postcss":           "^4.3.2",
